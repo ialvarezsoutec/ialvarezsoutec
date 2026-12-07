@@ -1,4 +1,4 @@
-Apasionado por el desarrollo de software y aprendiendo cada día del desarrollo agéntico. Claude Team hasta la muerte![Claude](https://img.shields.io/badge/Claude_Team-D97757?logo=claude&logoColor=white)
+Apasionado por el desarrollo de software y aprendiendo cada día del desarrollo agéntico. Claude Team hasta la muerte ![Claude](https://img.shields.io/badge/Claude_Team-D97757?logo=claude&logoColor=white)
 ```
 * * * * * * ████████████████████
  * * * * *  ░░░░░░░░░░░░░░░░░░░░
