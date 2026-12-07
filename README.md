@@ -1,16 +1,19 @@
-## Hi there 👋
+Apasionado por el desarrollo de software y aprendiendo cada día del desarrollo agéntico. Claude Team hasta la muerte. ✻✴️
 
-<!--
-**ialvarezsoutec/ialvarezsoutec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Claude](https://img.shields.io/badge/Claude_Team-D97757?logo=claude&logoColor=white)
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```
+* * * * * * ████████████████████
+ * * * * *  ░░░░░░░░░░░░░░░░░░░░
+* * * * * * ████████████████████
+ * * * * *  ░░░░░░░░░░░░░░░░░░░░
+* * * * * * ████████████████████
+ * * * * *  ░░░░░░░░░░░░░░░░░░░░
+* * * * * * ████████████████████
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+████████████████████████████████
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+████████████████████████████████
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+████████████████████████████████
+```
